@@ -1,0 +1,105 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 5px 0;
+    display: flex;
+    justify-content: center;
+}
+.j1
+{
+    width: 800px;
+    height: 750px;
+    border-radius: 10px;
+    border: solid black;
+}
+.a1 {
+    display: grid;
+    grid-template-columns: 220px 220px;
+    column-gap: 20px;
+}
+
+.b1 {
+    min-width: 0;
+}
+
+.b1 h2 {
+    margin: 20px 0 15px;
+}
+
+.b1 input {
+    width: 210px;
+    height: 28px;
+}
+
+
+.b2 {
+    min-width: 0;
+}
+
+.b2 h2 {
+    margin: 20px 0 15px;
+}
+
+.b2 input {
+    width: 210px;
+    height: 28px;
+}
+.b3 {
+    min-width: 0;
+}
+
+.b3 h2 {
+    margin: 20px 0 15px;
+}
+
+.b3 input {
+    width: 210px;
+    height: 28px;
+}
+.b4 {
+    min-width: 0;
+}
+
+.b4 h2 {
+    margin: 20px 0 15px;
+}
+
+.b4 input {
+    width: 210px;
+    height: 28px;
+}
+
+.b5 {
+    min-width: 0;
+}
+
+.b5 h2 {
+    margin: 20px 0 15px;
+}
+
+.b5 input {
+    width: 210px;
+    height: 28px;
+}
+
+.b6 {
+    min-width: 0;
+}
+
+.b6 h2 {
+    margin: 20px 0 15px;
+}
+
+.b6 input {
+    width: 210px;
+    height: 28px;
+}
+
+.l1{
+    top: 50px;
+    right: 50px;
+    border-radius: 40px;
+}
